@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/cadastro.css">
+</head>
+
+<body>
+
+    <!-- FUNDO -->
+    <div class="stars" id="stars"></div>
+    <div class="glow"></div>
+
+    <main class="register-container">
+
+        <div class="register-card">
+
+            <div class="logo">
+                <h1>ORBE</h1>
+                <span>DAS LETRAS</span>
+            </div>
+
+            <p class="subtitle">
+                Crie sua conta
+            </p>
+
+            <form class="register-form">
+
+                <!-- FOTO (CÍRCULO + INPUT) -->
+                <div class="foto-wrapper">
+
+                    <div class="foto-container">
+                        <img id="preview" src="https://via.placeholder.com/150" alt="Foto">
+                    </div>
+
+                    <input type="file" id="fotoInput" accept="image/*">
+
+                </div>
+
+                <!-- CAMPOS -->
+                <div class="input-group">
+                    <input type="text" id="nomeInput" placeholder="Nome completo" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="text" id="usuarioInput" placeholder="Nome de usuário" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="emailInput" placeholder="E-mail" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="senhaInput" placeholder="Senha" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="confirmarSenhaInput" placeholder="Confirmar senha" required>
+                </div>
+
+                <button type="submit" class="btn-register">
+                    Criar Conta
+                </button>
+
+            </form>
+            
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 Orbe das Letras. Todos os direitos reservados.
+    </footer>
+
+    <!-- SCRIPT -->
+    <script src="../js/cadastro.js"></script>
+
+</body>
+</html>

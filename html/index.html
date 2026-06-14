@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orbe das Letras</title>
+
+  <!-- FONTES -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+  <!-- FUNDO -->
+  <div class="stars" id="stars"></div>
+  <div class="glow"></div>
+
+  <!-- HOME -->
+  <section class="home">
+
+    <!-- LOGO -->
+    <div class="logo-area">
+
+      <div class="orbit orbit-1"><div class="dot dot-1"></div></div>
+      <div class="orbit orbit-2"><div class="dot dot-2"></div></div>
+      <div class="orbit orbit-3"><div class="dot dot-3"></div></div>
+
+      <div class="logo-placeholder">
+        <span>ORBE</span>
+      </div>
+
+    </div>
+
+    <!-- TÍTULO -->
+    <h1>ORBE <span>DAS LETRAS</span></h1>
+
+    <!-- DESCRIÇÃO -->
+    <p>
+      Entre mundos e estrelas. Uma experiência literária inspirada pelo
+      universo, pela imaginação e pela descoberta.
+    </p>
+
+    <!-- BOTÕES -->
+    <div class="buttons">
+      <a href="#" class="btn btn-primary" onclick="openModal('login'); return false;">Entrar</a>
+      <a href="../Orbe-Ada/html/explorar.html" class="btn btn-secondary">Explorar</a>
+    </div>
+
+    <a href="#" class="link-cadastro" onclick="openModal('cadastro'); return false;">Cadastre-se</a>
+
+    <a href="html/dashboard.html" class="link-dashboard">→ Entrar direto no Dashboard</a>
+
+  </section>
+
+  <!-- ===========================
+       MODAIS
+  ============================ -->
+
+  <!-- LOGIN -->
+  <div class="auth-modal" id="login-modal">
+    <div class="auth-container">
+
+      <button class="modal-close" onclick="closeModal()">←</button>
+
+      <div class="auth-card">
+        <div class="logo">
+          <h1>ORBE</h1>
+          <span>DAS LETRAS</span>
+        </div>
+
+        <p class="subtitle">Entre mundos e conhecimento.</p>
+
+        <form class="auth-form" id="modal-login-form">
+          <div class="input-group">
+            <input type="email" id="modal-email" placeholder="E-mail" required>
+          </div>
+
+          <div class="input-group">
+            <input type="password" id="modal-senha" placeholder="Senha" required>
+          </div>
+
+          <button type="submit" class="btn-login">Entrar</button>
+        </form>
+
+        <div class="footer-links">
+          <a href="#" onclick="openModal('cadastro')">Criar conta</a>
+          <a href="#" onclick="openModal('recuperar')">Recuperar senha</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CADASTRO -->
+  <div class="auth-modal" id="cadastro-modal">
+    <div class="auth-container">
+
+      <button class="modal-close" onclick="closeModal()">←</button>
+
+      <div class="auth-card">
+
+        <div class="logo">
+          <h1>ORBE</h1>
+          <span>DAS LETRAS</span>
+        </div>
+
+        <p class="subtitle">Crie sua conta e explore novos universos.</p>
+
+        <form class="auth-form" id="modal-register-form">
+
+          <div class="input-group">
+            <input type="text" id="modal-nome" placeholder="Nome completo" required>
+          </div>
+
+          <div class="input-group">
+            <input type="email" id="modal-email-cadastro" placeholder="E-mail" required>
+          </div>
+
+          <div class="input-group">
+            <input type="password" id="modal-senha-cadastro" placeholder="Senha" required>
+          </div>
+
+          <div class="input-group">
+            <input type="password" id="modal-confirmar" placeholder="Confirmar senha" required>
+          </div>
+
+          <div class="foto-input-group">
+            <label for="modal-foto" class="foto-label">Adicionar Foto</label>
+            <input type="file" id="modal-foto" accept="image/*">
+            <span id="modal-foto-status"></span>
+          </div>
+
+          <button type="submit" class="btn-register">Criar Conta</button>
+
+        </form>
+
+        <div class="footer-links">
+          <a href="#" onclick="openModal('login')">Já possui conta?</a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- RECUPERAR SENHA -->
+  <div class="auth-modal" id="recuperar-modal">
+    <div class="auth-container">
+
+      <button class="modal-close" onclick="closeModal()">←</button>
+
+      <div class="auth-card">
+
+        <div class="logo">
+          <h1>ORBE</h1>
+          <span>DAS LETRAS</span>
+        </div>
+
+        <p class="subtitle">Informe seu e-mail para recuperar sua senha.</p>
+
+        <form class="auth-form" id="modal-recover-form">
+          <div class="input-group">
+            <input type="email" id="modal-email-recuperar" placeholder="Digite seu e-mail" required>
+          </div>
+
+          <button type="submit" class="btn-recover">Enviar Código</button>
+        </form>
+
+        <div class="message" id="modal-recover-message"></div>
+
+        <div class="footer-links">
+          <a href="#" onclick="openModal('login')">Voltar ao login</a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Orbe das Letras. Todos os direitos reservados.
+  </footer>
+
+  <!-- JS -->
+  <script src="js/index.js"></script>
+
+</body>
+</html>

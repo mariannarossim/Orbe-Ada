@@ -1,0 +1,636 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html, body{
+    width:100%;
+    height:100%;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+    position:relative;
+    overflow:hidden;
+
+    display:flex;
+    flex-direction:column;
+
+    font-family:'Outfit', sans-serif;
+    color:white;
+
+    background:
+    radial-gradient(circle at top,
+    #112D4E 0%,
+    #050816 45%,
+    #02030A 100%);
+}
+
+/* =========================
+   ESTRELAS
+========================= */
+
+.stars{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    z-index:0;
+}
+
+.star{
+    position:absolute;
+    background:white;
+    border-radius:50%;
+    opacity:0.5;
+    animation:blink 4s infinite ease-in-out;
+}
+
+@keyframes blink{
+    0%{ opacity:0.2; }
+    50%{ opacity:1; }
+    100%{ opacity:0.2; }
+}
+
+/* =========================
+   GLOW
+========================= */
+
+.glow{
+    position:absolute;
+
+    width:45vw;
+    height:45vw;
+
+    max-width:700px;
+    max-height:700px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(rgba(63,114,175,0.16), transparent 70%);
+
+    filter:blur(90px);
+    z-index:1;
+}
+
+/* =========================
+   HOME
+========================= */
+
+.home{
+    position:relative;
+    z-index:2;
+
+    flex:1;
+    width:100%;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:5vh 5vw;
+}
+
+/* =========================
+   LOGO AREA
+========================= */
+
+.logo-area{
+    position:relative;
+
+    width:min(24vw, 240px);
+    height:min(24vw, 240px);
+
+    min-width:170px;
+    min-height:170px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin-bottom:3vh;
+}
+
+/* =========================
+   ÓRBITAS
+========================= */
+
+.orbit{
+    position:absolute;
+    border-radius:50%;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.orbit-1{
+    width:100%;
+    height:100%;
+    animation:rotate 25s linear infinite;
+}
+
+.orbit-2{
+    width:76%;
+    height:76%;
+    animation:rotateReverse 18s linear infinite;
+}
+
+.orbit-3{
+    width:54%;
+    height:54%;
+    animation:rotate 12s linear infinite;
+}
+
+/* =========================
+   ANIMAÇÕES
+========================= */
+
+@keyframes rotate{
+    from{ transform:rotate(0deg); }
+    to{ transform:rotate(360deg); }
+}
+
+@keyframes rotateReverse{
+    from{ transform:rotate(360deg); }
+    to{ transform:rotate(0deg); }
+}
+
+/* =========================
+   PONTOS
+========================= */
+
+.dot{
+    position:absolute;
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:#DBE2EF;
+}
+
+.dot-1{ top:-3px; left:50%; }
+.dot-2{ bottom:15px; right:15px; }
+.dot-3{ top:18px; left:10px; }
+
+/* =========================
+   LOGO
+========================= */
+
+.logo-placeholder{
+    width:42%;
+    height:42%;
+
+    min-width:80px;
+    min-height:80px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:0 0 35px rgba(63,114,175,0.12);
+}
+
+.logo-placeholder span{
+    font-family:'Orbitron', sans-serif;
+    font-size:clamp(0.7rem, 1vw, 0.9rem);
+    letter-spacing:3px;
+    color:#DBE2EF;
+}
+
+/* =========================
+   TÍTULO
+========================= */
+
+h1{
+    font-family:'Orbitron', sans-serif;
+
+    font-size:clamp(1.8rem, 4vw, 3.5rem);
+    font-weight:500;
+
+    letter-spacing:clamp(4px, 0.8vw, 12px);
+    line-height:1.2;
+
+    margin-bottom:2vh;
+
+    text-transform:uppercase;
+}
+
+h1 span{
+    color:#3F72AF;
+}
+
+/* =========================
+   TEXTO
+========================= */
+
+p{
+    width:min(90%, 620px);
+
+    color:#AEBFD1;
+
+    font-size:clamp(0.82rem, 1vw, 1rem);
+
+    line-height:1.9;
+    letter-spacing:0.5px;
+
+    margin-bottom:3vh;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:16px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:12px 24px;
+    border-radius:50px;
+    text-decoration:none;
+
+    letter-spacing:2px;
+    font-size:0.72rem;
+
+    transition:0.3s;
+
+    text-transform:uppercase; /* padrão */
+}
+
+/* PRIMARY */
+
+.btn-primary{
+    background:#3F72AF;
+    color:white;
+
+    box-shadow:0 0 20px rgba(63,114,175,0.25);
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 35px rgba(63,114,175,0.45);
+}
+
+/* SECONDARY */
+
+.btn-secondary{
+    background:transparent;
+    color:#DBE2EF;
+    border:1px solid rgba(255,255,255,0.15);
+    box-shadow:none;
+}
+
+.btn-secondary:hover{
+    transform:translateY(-3px);
+    border-color:rgba(255,255,255,0.3);
+    background:rgba(255,255,255,0.05);
+}
+
+/* LINK CADASTRO */
+
+.link-cadastro{
+    margin-top:16px;
+
+    color:#AEBFD1;
+    font-size:0.78rem;
+    letter-spacing:1.5px;
+
+    text-decoration:none;
+
+    transition:color 0.3s;
+}
+
+.link-cadastro:hover{
+    color:white;
+}
+
+/* LINK DASHBOARD */
+
+.link-dashboard{
+    margin-top:10px;
+
+    color:#3F72AF;
+    font-size:0.72rem;
+    letter-spacing:1.5px;
+
+    text-decoration:none;
+
+    transition:color 0.3s;
+}
+
+.link-dashboard:hover{
+    color:#6FA0D9;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+    .home{
+        padding:40px 20px;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    .btn{
+        width:190px;
+        text-align:center;
+    }
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    position:relative;
+    z-index:2;
+
+    padding:18px 20px;
+
+    text-align:center;
+
+    color:#AEBFD1;
+    font-size:0.72rem;
+    letter-spacing:1px;
+
+    border-top:1px solid rgba(255,255,255,0.05);
+}
+
+/* =========================
+   AUTH MODAIS
+========================= */
+
+.auth-modal{
+    display:none;
+
+    position:fixed;
+    inset:0;
+
+    z-index:100;
+
+    overflow-y:auto;
+
+    background:rgba(2,3,10,0.88);
+    backdrop-filter:blur(8px);
+}
+
+.auth-modal.active{
+    display:block;
+}
+
+/* Containers */
+
+.auth-modal .auth-container{
+    position:relative;
+    min-height:100vh;
+    height:auto;
+    padding:60px 20px 40px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* BOTÃO FECHAR */
+
+.modal-close{
+    position:absolute;
+    top:20px;
+    left:20px;
+
+    z-index:10;
+
+    width:40px;
+    height:40px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,0.08);
+    color:white;
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.modal-close:hover{
+    background:rgba(255,255,255,0.15);
+    transform:scale(1.1);
+}
+
+/* AJUSTES INTERNOS */
+
+.auth-modal p{
+    width:100%;
+    font-size:0.95rem;
+    line-height:1.7;
+    margin-bottom:0;
+}
+
+.auth-modal h1{
+    margin-bottom:0;
+    letter-spacing:10px;
+}
+
+/* =========================
+   AUTH CARD
+========================= */
+
+.auth-card{
+    width:90%;
+    max-width:420px;
+
+    padding:50px 40px;
+    text-align:center;
+
+    border-radius:24px;
+    backdrop-filter:blur(20px);
+
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.07);
+
+    box-shadow:0 0 60px rgba(0,0,0,0.5);
+}
+
+.auth-card .logo{
+    margin-bottom:14px;
+}
+
+.auth-card .logo h1{
+    font-size:2rem;
+    font-weight:500;
+    letter-spacing:10px;
+    margin-bottom:4px;
+}
+
+.auth-card .logo span{
+    font-size:0.8rem;
+    letter-spacing:5px;
+    color:#3F72AF;
+}
+
+.subtitle{
+    margin-bottom:28px;
+    font-size:0.88rem;
+    color:#6A8AAD;
+}
+
+.auth-form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.input-group input{
+    width:100%;
+    padding:14px 18px;
+
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,0.06);
+    outline:none;
+
+    font-family:'Outfit', sans-serif;
+    font-size:0.88rem;
+    color:#fff;
+
+    background:rgba(255,255,255,0.04);
+    transition:0.25s;
+}
+
+.input-group input::placeholder{
+    color:#4A6880;
+}
+
+.input-group input:focus{
+    border-color:rgba(63,114,175,0.6);
+    box-shadow:0 0 12px rgba(63,114,175,0.15);
+}
+
+.btn-login,
+.btn-register,
+.btn-recover{
+    margin-top:6px;
+    padding:14px;
+
+    border:none;
+    border-radius:50px;
+
+    font-family:'Outfit', sans-serif;
+    font-size:0.8rem;
+    letter-spacing:3px;
+    text-transform:uppercase;
+
+    cursor:pointer;
+    color:#fff;
+    background:#3F72AF;
+
+    transition:0.3s;
+    box-shadow:0 0 18px rgba(63,114,175,0.2);
+    width:100%;
+}
+
+.btn-login:hover,
+.btn-register:hover,
+.btn-recover:hover{
+    transform:translateY(-2px);
+    box-shadow:0 0 30px rgba(63,114,175,0.4);
+}
+
+.footer-links{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.footer-links a{
+    color:#4A6880;
+    text-decoration:none;
+    font-size:0.8rem;
+    transition:color 0.2s;
+}
+
+.footer-links a:hover{
+    color:#AEBFD1;
+}
+
+.foto-input-group{
+    margin:10px 0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:8px;
+}
+
+.foto-label{
+    display:inline-block;
+    padding:10px 16px;
+
+    border-radius:12px;
+    font-size:0.82rem;
+    letter-spacing:1px;
+
+    cursor:pointer;
+
+    color:#3F72AF;
+    background:rgba(63,114,175,0.1);
+    border:1px solid rgba(63,114,175,0.25);
+
+    transition:0.25s;
+}
+
+.foto-label:hover{
+    background:rgba(63,114,175,0.2);
+}
+
+#modal-foto{
+    display:none;
+}
+
+#modal-foto-status{
+    font-size:0.78rem;
+    color:#AEBFD1;
+    letter-spacing:0.5px;
+}
+
+.message{
+    margin-top:12px;
+    font-size:0.82rem;
+    color:#6FA0D9;
+}

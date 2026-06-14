@@ -1,0 +1,128 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Outfit', sans-serif;
+    color: white;
+    background: radial-gradient(circle at top, #112D4E 0%, #050816 45%, #02030A 100%);
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 60px 20px 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+header h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    font-weight: 500;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: #DBE2EF;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 0.85rem;
+    color: #6A8AAD;
+    letter-spacing: 2px;
+}
+
+.acervo {
+    max-width: 860px;
+    margin: 48px auto 80px;
+    background: rgba(255, 255, 255, 0.015);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 0 20px;
+}
+
+.livro {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+    padding: 28px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    transition: background 0.25s;
+}
+
+.livro:last-child {
+    border-bottom: none;
+}
+
+.livro:hover {
+    background: rgba(63, 114, 175, 0.06);
+}
+
+.capa {
+    flex-shrink: 0;
+    width: 88px;
+}
+
+.capa img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    display: block;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    justify-content: center;
+    min-width: 0;
+}
+
+.info h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #DBE2EF;
+    text-transform: uppercase;
+    line-height: 1.4;
+}
+
+.info h3 {
+    font-size: 0.76rem;
+    font-weight: 400;
+    color: #3F72AF;
+    letter-spacing: 1px;
+}
+
+.referencia {
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.2);
+    line-height: 1.55;
+}
+
+.descricao {
+    font-size: 0.81rem;
+    color: #6A8AAD;
+    line-height: 1.75;
+}
+
+footer {
+    text-align: center;
+    padding: 24px 20px;
+    color: #2E4A62;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+@media (max-width: 600px) {
+    .livro {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .capa {
+        width: 72px;
+    }
+}

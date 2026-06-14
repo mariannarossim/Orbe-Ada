@@ -1,0 +1,421 @@
+/* =========================
+   RESET E BASE
+========================= */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    display: flex;
+    height: 100vh;
+    font-family: 'Outfit', sans-serif;
+    color: white;
+    background: radial-gradient(circle at top, #112D4E 0%, #050816 45%, #02030A 100%);
+    overflow: hidden;
+}
+
+/* =========================
+   ESTRELAS (FUNDO)
+========================= */
+.stars {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.5;
+    animation: blink 4s infinite ease-in-out;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 0.2; }
+    50% { opacity: 0.8; }
+}
+
+/* =========================
+   GLOW
+========================= */
+.glow {
+    position: fixed;
+    top: 0;
+    left: 250px;
+    right: 0;
+
+    width: 45vw;
+    height: 45vw;
+    max-width: 700px;
+    max-height: 700px;
+
+    border-radius: 50%;
+    background: radial-gradient(rgba(63, 114, 175, 0.14), transparent 70%);
+    filter: blur(90px);
+    z-index: 0;
+
+    pointer-events: none;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar {
+    width: 250px;
+    background: rgba(16, 42, 76, 0.5);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    z-index: 2;
+    flex-shrink: 0;
+}
+
+.sidebar-logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #3F72AF;
+    letter-spacing: 2px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #AEBFD1;
+    padding: 10px;
+    display: block;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    transition: 0.3s;
+    font-size: 0.9rem;
+}
+
+.menu a:hover {
+    background: rgba(63, 114, 175, 0.2);
+    color: white;
+}
+
+.user {
+    margin-top: auto;
+    font-size: 0.8rem;
+    color: #506882;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.main {
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+    z-index: 1;
+}
+
+/* =========================
+   DASHBOARD HERO
+========================= */
+.dashboard-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px 0 40px;
+}
+
+/* =========================
+   LOGO AREA
+========================= */
+.logo-area {
+    position: relative;
+
+    width: min(22vw, 220px);
+    height: min(22vw, 220px);
+
+    min-width: 160px;
+    min-height: 160px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 24px;
+}
+
+/* =========================
+   ÓRBITAS
+========================= */
+.orbit {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.orbit-1 {
+    width: 100%;
+    height: 100%;
+    animation: rotate 25s linear infinite;
+}
+
+.orbit-2 {
+    width: 76%;
+    height: 76%;
+    animation: rotateReverse 18s linear infinite;
+}
+
+.orbit-3 {
+    width: 54%;
+    height: 54%;
+    animation: rotate 12s linear infinite;
+}
+
+/* =========================
+   ANIMAÇÕES
+========================= */
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+@keyframes rotateReverse {
+    from { transform: rotate(360deg); }
+    to   { transform: rotate(0deg); }
+}
+
+/* =========================
+   PONTOS
+========================= */
+.dot {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #DBE2EF;
+}
+
+.dot-1 { top: -3px; left: 50%; }
+.dot-2 { bottom: 15px; right: 15px; }
+.dot-3 { top: 18px; left: 10px; }
+
+/* =========================
+   LOGO PLACEHOLDER
+========================= */
+.logo-placeholder {
+    width: 42%;
+    height: 42%;
+    min-width: 75px;
+    min-height: 75px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 35px rgba(63, 114, 175, 0.12);
+}
+
+.logo-placeholder span {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(0.6rem, 0.9vw, 0.85rem);
+    letter-spacing: 3px;
+    color: #DBE2EF;
+}
+
+/* =========================
+   TÍTULO DO DASHBOARD
+========================= */
+.dashboard-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.4rem, 2.5vw, 2.4rem);
+    font-weight: 500;
+    letter-spacing: clamp(4px, 0.6vw, 10px);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.dashboard-title span {
+    color: #3F72AF;
+}
+
+.dashboard-subtitle {
+    font-size: 0.88rem;
+    color: #6A8AAD;
+    letter-spacing: 0.5px;
+    line-height: 1.8;
+}
+
+/* =========================
+   CARDS
+========================= */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgba(16, 42, 76, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 16px;
+    transition: 0.3s;
+    cursor: pointer;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(63, 114, 175, 0.15);
+    border-color: rgba(63, 114, 175, 0.3);
+}
+
+.card h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #3F72AF;
+    letter-spacing: 1px;
+}
+
+.card p {
+    font-size: 0.85rem;
+    color: #AEBFD1;
+    line-height: 1.6;
+}
+
+/* =========================
+   SEÇÃO DE CONTEÚDO
+========================= */
+.content-section {
+    margin-top: 40px;
+}
+
+.section-head {
+    margin-bottom: 20px;
+}
+
+.section-label {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+    color: #3F72AF;
+}
+
+.head-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-top: 6px;
+}
+
+.head-row h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1rem, 1.5vw, 1.4rem);
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.head-row h2 span {
+    color: #3F72AF;
+}
+
+.see-all {
+    font-size: 0.78rem;
+    color: #6A8AAD;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.see-all:hover {
+    color: #DBE2EF;
+}
+
+/* =========================
+   PRATELEIRA DE LIVROS
+========================= */
+.books-shelf {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 12px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(63, 114, 175, 0.3) transparent;
+}
+
+.books-shelf::-webkit-scrollbar {
+    height: 4px;
+}
+
+.books-shelf::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.books-shelf::-webkit-scrollbar-thumb {
+    background: rgba(63, 114, 175, 0.3);
+    border-radius: 4px;
+}
+
+.book-cover-card {
+    flex-shrink: 0;
+    width: 140px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(16, 42, 76, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    cursor: pointer;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.book-cover-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(63, 114, 175, 0.4);
+}
+
+.book-cover-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.book-cover-info {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.cover-tag {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.55rem;
+    letter-spacing: 1.5px;
+    color: #3F72AF;
+}
+
+.book-cover-info h4 {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #DBE2EF;
+    line-height: 1.3;
+}
+
+.cover-author {
+    font-size: 0.72rem;
+    color: #6A8AAD;
+}

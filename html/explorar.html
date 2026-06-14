@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorar — Orbe das Letras</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/explorar.css">
+</head>
+<body>
+
+    <div id="stars"></div>
+    <div class="glow"></div>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero-section">
+
+        <div class="logo-area">
+            <div class="orbit orbit-1"><div class="dot dot-1"></div></div>
+            <div class="orbit orbit-2"><div class="dot dot-2"></div></div>
+            <div class="orbit orbit-3"><div class="dot dot-3"></div></div>
+            <div class="logo-placeholder"><span>LOGO</span></div>
+        </div>
+
+        <h1>ORBE <span>DAS LETRAS</span></h1>
+        <p class="hero-desc">Uma biblioteca digital de astronomia, física e astrofísica — livros, artigos científicos e imagens organizados em um único ambiente.</p>
+
+        <div class="hero-pills">
+            <span class="pill">📚 Livros</span>
+            <span class="pill">📄 Artigos</span>
+            <span class="pill">🔭 Imagens</span>
+        </div>
+
+        <button class="btn-scroll" onclick="scrollToAcervo()">Explorar Acervo ↓</button>
+
+    </section>
+
+    <!-- ===== ACERVO ===== -->
+    <section id="acervo-section">
+
+        <div class="section-header">
+            <p class="acervo-tag">✦ ASTRONOMIA</p>
+            <h2>Acervo <span>em destaque</span></h2>
+            <p>7 obras para começar sua jornada pelo cosmos.</p>
+        </div>
+
+        <div class="books-grid">
+
+            <div class="book-card">
+                <div class="book-tag">COSMOLOGIA</div>
+                <p class="book-author">SAGAN, Carl</p>
+                <h3 class="book-title">Cosmos</h3>
+                <p class="book-desc">Obra clássica de divulgação científica que apresenta a evolução do universo, da vida e do pensamento científico. Combina astronomia, história e filosofia de forma acessível.</p>
+                <div class="book-ref">Companhia das Letras, 2017</div>
+            </div>
+
+            <div class="book-card">
+                <div class="book-tag">EXPLORAÇÃO ESPACIAL</div>
+                <p class="book-author">SAGAN, Carl</p>
+                <h3 class="book-title">Pálido Ponto Azul</h3>
+                <p class="book-desc">A partir da famosa imagem da Terra vista do espaço, o autor reflete sobre a fragilidade do planeta e a importância da exploração espacial com abordagem científica e filosófica.</p>
+                <div class="book-ref">Companhia das Letras, 2019</div>
+            </div>
+
+            <div class="book-card">
+                <div class="book-tag">COSMOLOGIA</div>
+                <p class="book-author">HAWKING, Stephen</p>
+                <h3 class="book-title">Uma Breve História do Tempo</h3>
+                <p class="book-desc">Apresenta conceitos fundamentais da cosmologia — origem do universo, buracos negros e a natureza do tempo — em linguagem acessível para leitores sem formação técnica.</p>
+                <div class="book-ref">Intrínseca, 2015</div>
+            </div>
+
+            <div class="book-card">
+                <div class="book-tag">FÍSICA TEÓRICA</div>
+                <p class="book-author">HAWKING, Stephen</p>
+                <h3 class="book-title">O Universo numa Casca de Noz</h3>
+                <p class="book-desc">Teorias avançadas da física, como teoria das cordas e dimensões extras, apresentadas com ilustrações explicativas para tornar o conteúdo mais compreensível.</p>
+                <div class="book-ref">Intrínseca, 2016</div>
+            </div>
+
+            <div class="book-card">
+                <div class="book-tag">ASTROFÍSICA</div>
+                <p class="book-author">TYSON, Neil deGrasse</p>
+                <h3 class="book-title">Astrofísica para Apressados</h3>
+                <p class="book-desc">Apresenta os conceitos essenciais da astrofísica de forma breve e objetiva. Indicado para quem busca uma introdução rápida e clara aos principais temas do universo.</p>
+                <div class="book-ref">Planeta, 2017</div>
+            </div>
+
+            <div class="book-card">
+                <div class="book-tag">EVOLUÇÃO CÓSMICA</div>
+                <p class="book-author">TYSON, N. D.; STRAUSS, M. A.; GOT, J. R.</p>
+                <h3 class="book-title">Origens</h3>
+                <p class="book-desc">Explora a história do universo desde o Big Bang até o surgimento da vida, integrando conhecimentos de diferentes áreas científicas em uma narrativa sobre a evolução cósmica.</p>
+                <div class="book-ref">Planeta, 2016</div>
+            </div>
+
+            <div class="book-card">
+                <div class="book-tag">MITOLOGIA & CIÊNCIA</div>
+                <p class="book-author">GLEISER, Marcelo</p>
+                <h3 class="book-title">A Dança do Universo</h3>
+                <p class="book-desc">Analisa como diferentes culturas explicaram a origem do universo ao longo da história, relacionando mitologia, filosofia e ciência até as teorias modernas da cosmologia.</p>
+                <div class="book-ref">Companhia das Letras, 2006</div>
+            </div>
+
+        </div>
+
+        <div class="acervo-cta">
+            <p>O acervo completo tem <strong>+1.200 obras</strong> em 12 categorias.</p>
+            <button class="btn-primary" onclick="openModal('cadastro')">Criar sua conta</button>
+            <a class="cta-link" href="#" onclick="openModal('login'); return false;">Já tenho conta</a>
+        </div>
+
+    </section>
+
+    <!-- ===== MODAL CADASTRO ===== -->
+    <div class="auth-modal" id="cadastro-modal">
+        <div class="auth-container">
+
+            <button class="modal-close" onclick="closeModal()">←</button>
+
+            <div class="auth-card">
+                <div class="logo">
+                    <h1>ORBE</h1>
+                    <span>DAS LETRAS</span>
+                </div>
+                <p class="subtitle">Crie sua conta e explore novos universos.</p>
+
+                <form class="auth-form" id="modal-register-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="Nome completo" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="E-mail" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" placeholder="Senha" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" placeholder="Confirmar senha" required>
+                    </div>
+                    <button type="submit" class="btn-register">Criar Conta</button>
+                </form>
+
+                <div class="footer-links">
+                    <a href="#" onclick="openModal('login'); return false;">Já possui conta? Entrar</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===== MODAL LOGIN ===== -->
+    <div class="auth-modal" id="login-modal">
+        <div class="auth-container">
+
+            <button class="modal-close" onclick="closeModal()">←</button>
+
+            <div class="auth-card">
+                <div class="logo">
+                    <h1>ORBE</h1>
+                    <span>DAS LETRAS</span>
+                </div>
+                <p class="subtitle">Entre mundos e conhecimento.</p>
+
+                <form class="auth-form" id="modal-login-form">
+                    <div class="input-group">
+                        <input type="email" placeholder="E-mail" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" placeholder="Senha" required>
+                    </div>
+                    <button type="submit" class="btn-login">Entrar</button>
+                </form>
+
+                <div class="footer-links">
+                    <a href="#" onclick="openModal('cadastro'); return false;">Criar conta gratuita</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Orbe das Letras. Todos os direitos reservados.
+    </footer>
+
+    <script src="../js/explorar.js"></script>
+
+</body>
+</html>
